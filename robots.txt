@@ -1,0 +1,9 @@
+# robots.txt for LingoLeap
+User-agent: *
+Allow: /
+Sitemap: https://mrunknown-dot.github.io/limgoleap-test2/sitemap.xml
+
+# Disallow admin pages
+Disallow: /fix-user-data.html
+Disallow: /update-data-firebase.html
+Disallow: /upload-catalog.html
